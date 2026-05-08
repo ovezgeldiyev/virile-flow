@@ -1,0 +1,117 @@
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  background-color: #fff;
+  box-shadow: 0 0 5px #333;
+  &.sticky {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    animation-name: sticky;
+    animation-duration: 0.4s;
+    box-shadow: 0px 4px 4px 0px #00000021;
+  }
+  &__inner {
+    padding: 5px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    &-logo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 135px;
+      img {
+        width: 100%;
+      }
+    }
+    &-buttons {
+      display: flex;
+      align-items: center;
+    }
+  }
+  &Note {
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+    &__icon {
+      width: 28px;
+      height: 28px;
+      display: flex;
+      margin-right: 8px;
+      img {
+        width: 100%;
+      }
+    }
+    &__text {
+      width: calc(100% - 36px);
+      line-height: 100%;
+    }
+    small {
+      font-size: 9px;
+      line-height: 110%;
+    }
+    p {
+      font-size: 11px;
+      line-height: 110%;
+      font-weight: 700;
+    }
+  }
+}
+// 750px
+@mixin header-sm-md {
+  .header {
+    .auto__container {
+      padding: 0 20px;
+    }
+  }
+}
+// 540px
+@mixin header-xsm-sm {
+  .header {
+    .auto__container {
+      padding: 0 20px 0 10px;
+    }
+    &__inner {
+      padding: 8px 0;
+      &-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      &-logo {
+        width: 150px;
+      }
+    }
+    &Note {
+      width: 100%;
+      order: -1;
+      margin: 0 0 4px 0;
+      &__icon {
+        display: none;
+      }
+      &__text {
+        width: 100%;
+      }
+      p {
+        font-size: 10px;
+      }
+      small {
+        font-size: 8px;
+      }
+    }
+  }
+}
+@keyframes sticky {
+  0% {
+    top: -60px;
+    opacity: 0;
+  }
+  100% {
+    top: 0;
+    opacity: 1;
+  }
+}

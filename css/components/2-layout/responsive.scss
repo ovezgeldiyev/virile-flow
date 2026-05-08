@@ -1,0 +1,198 @@
+// 1450px
+@include xxxxlg-xxxxxlg {
+  // @include hero-xxxxlg-xxxxxlg;
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  @include hero-xxxlg-xxxxlg;
+  @include pricing-xxxlg-xxxxlg;
+}
+// 1250px
+@include xlg-xxlg-extra {
+  @include hero-xlg-xxlg-extra;
+}
+// 1180px
+@include xlg-xxlg {
+  h3 {
+    &.ex {
+      font-size: 35px;
+    }
+  }
+  @include hero-xlg-xxlg;
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  @include hero-lg-xlg;
+  @include pricing-lg-xlg;
+}
+// 930px
+@include md-lg {
+  h3 {
+    font-size: 25px;
+    &.ex {
+      font-size: 30px;
+    }
+  }
+  p {
+    &.lg {
+      font-size: 18px;
+    }
+  }
+  .button {
+    &.ex {
+      max-width: 350px;
+      font-size: 22px;
+      span {
+        width: 24px;
+        height: 24px;
+      }
+    }
+  }
+  h4 {
+    font-size: 28px;
+  }
+  @include hero-md-lg;
+  @include features-md-lg;
+  @include ingredients-md-lg;
+  @include approve-md-lg;
+  @include secure-md-lg;
+  @include quality-md-lg;
+  @include transform-md-lg;
+}
+// 840px
+@include md-lg-extra {
+  @include pricing-md-lg-extra;
+}
+// 750px
+@include sm-md {
+  .button {
+    &.uniq {
+      min-width: 130px;
+      font-size: 18px;
+    }
+    &.big {
+      max-width: 310px;
+    }
+    &.ex {
+      max-width: 310px;
+      font-size: 18px;
+    }
+  }
+  h2 {
+    font-size: 25px;
+  }
+  h3 {
+    &.ex {
+      font-size: 27px;
+    }
+  }
+  p {
+    &.lg {
+      font-size: 16px;
+    }
+  }
+  @include header-sm-md;
+  @include hero-sm-md;
+  @include promise-sm-md;
+  @include transform-sm-md;
+  @include ingredients-sm-md;
+  @include approve-sm-md;
+  @include results-sm-md;
+  @include quality-sm-md;
+  @include faq-sm-md;
+}
+// 650px
+@include sm-md-extra {
+  @include hero-sm-md-extra;
+  @include features-sm-md-extra;
+  @include ingredients-sm-md-extra;
+  @include approve-sm-md-extra;
+  @include secure-sm-md-extra;
+  @include quality-sm-md-extra;
+  @include transform-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  .button {
+    &.uniq {
+      font-size: 14px;
+      line-height: 100%;
+    }
+    &.primary {
+      font-size: 16px;
+      padding: 10px 20px;
+      text-align: center;
+      span {
+        min-width: 20px;
+        width: 20px;
+        height: 20px;
+        margin-right: 10px;
+      }
+    }
+    &.big {
+      max-width: 280px;
+      span {
+        width: 24px;
+        height: 24px;
+      }
+    }
+    &.ex {
+      max-width: 280px;
+      font-size: 16px;
+    }
+  }
+  .main {
+    padding-top: 71px;
+  }
+  h1 {
+    font-size: 16px;
+    b {
+      font-size: 120%;
+    }
+  }
+  h2 {
+    font-size: 22px;
+  }
+  h3 {
+    font-size: 21px;
+    &.ex {
+      font-size: 24px;
+    }
+  }
+  body {
+    font-size: 13px;
+  }
+  p {
+    &.lg {
+      font-size: 15px;
+    }
+    &.big {
+      font-size: 17px;
+    }
+  }
+  @include header-xsm-sm;
+  @include hero-xsm-sm;
+  @include promise-xsm-sm;
+  @include features-xsm-sm;
+  @include ingredients-xsm-sm;
+  @include approve-xsm-sm;
+  @include results-xsm-sm;
+  @include secure-xsm-sm;
+  @include faq-xsm-sm;
+  @include pricing-xsm-sm;
+  @include transform-xsm-sm;
+}
+// 440px
+@include xxsm-xsm {
+  @include hero-xxsm-xsm;
+}
+// 380px
+@include xxxsm-xxsm {
+  .auto__container {
+    padding: 0 15px;
+  }
+  // @include hero-xxxsm-xxsm;
+}

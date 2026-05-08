@@ -1,0 +1,147 @@
+h1 {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 120%;
+  color: $black;
+  b {
+    font-size: 130%;
+    font-weight: 700;
+    display: block;
+    color: #00adff;
+    text-shadow: 1px 1px 0 #cbcbcb;
+  }
+}
+
+h2 {
+  font-size: 29px;
+  line-height: 120%;
+  color: #00adff;
+  font-weight: 500;
+  b {
+    font-weight: 700;
+  }
+}
+
+h3 {
+  font-size: 30px;
+  line-height: 120%;
+  &.ex {
+    font-size: 40px;
+    line-height: 120%;
+  }
+}
+
+h4 {
+  font-size: 32px;
+  line-height: 90%;
+  b {
+    font-weight: 700;
+    text-align: center;
+  }
+  span {
+    font-size: 55%;
+    line-height: 110%;
+  }
+}
+
+h5 {
+  font-size: 20px;
+  line-height: 110%;
+}
+
+h6 {
+  font-size: 16px;
+  line-height: 110%;
+}
+p {
+  &.lg {
+    font-size: 21px;
+  }
+  &.big {
+    font-size: 19px;
+  }
+  &.sm {
+    font-size: 15px;
+  }
+  &.ex {
+    font-size: 13px;
+    line-height: 100%;
+  }
+}
+.main {
+  overflow: hidden;
+  padding-top: 58.25px;
+}
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-family: $mainFont;
+  &.uniq {
+    font-size: 20px;
+    background-color: $primary;
+    background: #0039b9;
+    color: #fff;
+    font-weight: 700;
+    padding: 5px 10px;
+    border-radius: 50px;
+    min-width: 230px;
+  }
+  &.primary {
+    font-size: 19px;
+    line-height: 120%;
+    color: rgb(13, 110, 253);
+    border-radius: 50px;
+    font-weight: 700;
+    padding: 12px 24px;
+    background-color: $primary;
+    text-decoration: underline;
+    span {
+      width: 24px;
+      height: 24px;
+      display: flex;
+      margin-right: 16px;
+      img {
+        width: 100%;
+      }
+    }
+    p {
+      position: relative;
+      color: $white;
+    }
+    small {
+      font-size: 70%;
+      color: #ff0;
+      font-weight: 400;
+    }
+  }
+  &.big {
+    width: 100%;
+    max-width: 380px;
+    p {
+      width: calc(100% - 40px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+  }
+  &.ex {
+    width: 100%;
+    max-width: 410px;
+    font-size: 28px;
+    p {
+      width: calc(100% - 40px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    span {
+      width: 30px;
+      height: 30px;
+    }
+  }
+}
